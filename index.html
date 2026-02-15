@@ -1,935 +1,146 @@
 <!doctype html>
-<html lang="en" class="h-full">
- <head>
+<html lang="en">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Vikash Kumar - Digital Marketing Expert in Delhi. Specializing in SEO, Google Ads, Meta Ads, and conversion-focused WordPress websites. 5+ years experience, 120+ businesses served.">
-  <meta name="keywords" content="digital marketing, SEO expert, Google Ads, Meta Ads, PPC, Delhi, digital marketer, WordPress websites">
-  <meta name="author" content="Vikash Kumar">
-  <meta property="og:title" content="Vikash Kumar | Digital Marketing Expert">
-  <meta property="og:description" content="Digital Marketing Expert specializing in SEO, Google Ads, and Meta Ads. Helping businesses improve visibility and drive measurable results.">
-  <meta property="og:type" content="website">
-  <title>Vikash Kumar | Digital Marketing Expert - SEO, Google Ads &amp; Meta Ads</title>
-  <link rel="preconnect" href="https://cdn.tailwindcss.com">
+  <meta name="description" content="Vikash - Marketing Portfolio. Performance marketing strategist specializing in SEO, paid ads, and conversion funnels.">
+  <title>Vikash | Marketing Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" as="style">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="/_sdk/element_sdk.js"></script>
-  <script src="/_sdk/data_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    body {
-      box-sizing: border-box;
-      font-family: 'Inter', sans-serif;
-    }
-    .font-heading {
-      font-family: 'Space Grotesk', sans-serif;
-    }
-    .gradient-text {
-      background: linear-gradient(135deg, #ffffff 0%, #dc2626 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-    .hero-gradient {
-      background: radial-gradient(ellipse at top right, rgba(185, 28, 28, 0.3) 0%, transparent 50%),
-                  radial-gradient(ellipse at bottom left, rgba(185, 28, 28, 0.2) 0%, transparent 50%),
-                  #0a0a0a;
-    }
-    .card-hover {
-      transition: all 0.3s ease;
-    }
-    .card-hover:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 20px 40px rgba(220, 38, 38, 0.25), 0 0 30px rgba(220, 38, 38, 0.15);
-      border-color: rgba(220, 38, 38, 0.3);
-    }
-    @media (hover: none) {
-      .card-hover:active {
-        transform: translateY(-2px);
-      }
-    }
-    .touch-manipulation {
-      touch-action: manipulation;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .animate-fade-in {
-      animation: fadeIn 0.8s ease-out forwards;
-    }
-    .animate-slide-up {
-      animation: slideUp 0.8s ease-out forwards;
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-    @keyframes slideUp {
-      from { opacity: 0; transform: translateY(30px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    .stat-bar {
-      background: linear-gradient(90deg, #dc2626 0%, #b91c1c 100%);
-    }
-    .glow-red {
-      box-shadow: 0 0 30px rgba(220, 38, 38, 0.3);
-    }
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #0a0a0a;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #dc2626;
-      border-radius: 4px;
-    }
-    .spinner {
-      border: 2px solid rgba(255, 255, 255, 0.3);
-      border-radius: 50%;
-      border-top: 2px solid white;
-      width: 20px;
-      height: 20px;
-      animation: spin 0.8s linear infinite;
-    }
-    @keyframes spin {
-      0% { transform: rotate(0deg); }
-      100% { transform: rotate(360deg); }
-    }
-    .toast {
-      position: fixed;
-      top: 20px;
-      right: 20px;
-      background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
-      color: white;
-      padding: 16px 24px;
-      border-radius: 12px;
-      box-shadow: 0 10px 40px rgba(220, 38, 38, 0.4);
-      z-index: 1000;
-      animation: slideInRight 0.4s ease-out;
-      max-width: 400px;
-    }
-    @keyframes slideInRight {
-      from { transform: translateX(400px); opacity: 0; }
-      to { transform: translateX(0); opacity: 1; }
-    }
-    .input-focus:focus {
-      outline: none;
-      border-color: #dc2626;
-      box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+    body { font-family: 'Manrope', sans-serif; }
+    .mesh {
+      background: radial-gradient(at 10% 20%, rgba(56, 189, 248, 0.2) 0px, transparent 50%),
+                  radial-gradient(at 90% 10%, rgba(16, 185, 129, 0.2) 0px, transparent 50%),
+                  radial-gradient(at 50% 80%, rgba(59, 130, 246, 0.2) 0px, transparent 50%),
+                  #020617;
     }
   </style>
-  <style>@view-transition { navigation: auto; }</style>
- </head>
- <body class="h-full bg-[#0a0a0a] text-white">
-  <div id="app-wrapper" class="w-full h-full overflow-auto"><!-- Navigation -->
-   <nav class="fixed top-0 left-0 right-0 z-50 bg-[#0a0a0a]/90 backdrop-blur-md border-b border-white/5" role="navigation" aria-label="Main navigation">
-    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-     <div class="font-heading font-bold text-xl tracking-tight"><span class="text-white">VIKASH</span><span class="text-red-600">.</span>
-     </div><!-- Desktop Menu -->
-     <div class="hidden md:flex items-center gap-8 text-sm font-medium" role="menu"><a href="#hero" class="text-gray-400 hover:text-white transition-colors" role="menuitem">Home</a> <a href="#services" class="text-gray-400 hover:text-white transition-colors" role="menuitem">Services</a> <a href="#results" class="text-gray-400 hover:text-white transition-colors" role="menuitem">Results</a> <a href="#about" class="text-gray-400 hover:text-white transition-colors" role="menuitem">About</a> <a href="#contact" class="bg-red-600 hover:bg-red-700 px-5 py-2.5 rounded-lg transition-colors font-semibold" role="menuitem">Contact</a>
-     </div><!-- Mobile Menu Button --> <button id="mobile-menu-btn" class="md:hidden text-white p-2 hover:bg-white/10 rounded-lg transition-colors" aria-label="Toggle mobile menu" aria-expanded="false">
-      <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-      </svg>
-      <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewbox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-      </svg></button>
-    </div><!-- Mobile Menu -->
-    <div id="mobile-menu" class="hidden md:hidden bg-[#0a0a0a]/95 backdrop-blur-md border-t border-white/5">
-     <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col gap-4"><a href="#hero" class="text-gray-400 hover:text-white transition-colors py-2 text-sm font-medium">Home</a> <a href="#services" class="text-gray-400 hover:text-white transition-colors py-2 text-sm font-medium">Services</a> <a href="#results" class="text-gray-400 hover:text-white transition-colors py-2 text-sm font-medium">Results</a> <a href="#about" class="text-gray-400 hover:text-white transition-colors py-2 text-sm font-medium">About</a> <a href="#contact" class="bg-red-600 hover:bg-red-700 px-5 py-2.5 rounded-lg transition-colors font-semibold text-center text-sm">Contact</a>
-     </div>
-    </div>
-   </nav><!-- Hero Section -->
-   <header id="hero" class="hero-gradient min-h-screen flex items-center justify-center relative overflow-hidden px-4 sm:px-6 lg:px-8"><!-- Ambient glow effects -->
-    <div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-red-600/20 rounded-full blur-[120px] pointer-events-none"></div>
-    <div class="absolute bottom-1/4 left-1/2 -translate-x-1/2 w-[400px] h-[400px] bg-red-900/10 rounded-full blur-[100px] pointer-events-none"></div>
-    <div class="max-w-4xl mx-auto w-full py-20 sm:py-24 relative z-10">
-     <div class="text-center"><!-- Top Badge -->
-      <div class="animate-fade-in mb-8 sm:mb-10"><span class="inline-flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 bg-white/5 backdrop-blur-md border border-white/10 rounded-full text-white text-xs sm:text-sm font-medium tracking-wide shadow-lg">
-        <div class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div> Available for Projects </span>
-      </div><!-- Main Heading -->
-      <h1 id="headline" class="font-heading font-bold tracking-tight mb-4 sm:mb-5 animate-slide-up text-white" style="font-size: clamp(2.5rem, 8vw, 5rem); line-height: 1.1;">Vikash Kumar</h1><!-- Sub Heading -->
-      <p id="sub-headline" class="font-heading font-semibold text-red-500 mb-5 sm:mb-6 animate-slide-up" style="font-size: clamp(1.125rem, 3vw, 1.75rem); animation-delay: 0.1s; line-height: 1.3;">Digital Marketing &amp; Performance Strategist</p><!-- Supporting Line -->
-      <p id="hero-description" class="text-gray-300 max-w-2xl mx-auto mb-10 sm:mb-12 animate-slide-up leading-relaxed" style="font-size: clamp(1rem, 2vw, 1.125rem); animation-delay: 0.2s;">Helping businesses grow through SEO, Google Ads, and Meta Ads with real, measurable results.</p><!-- CTA Buttons -->
-      <div class="animate-slide-up flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5" style="animation-delay: 0.3s"><button id="cta-button" class="group bg-red-600 hover:bg-red-700 active:bg-red-800 px-7 sm:px-9 py-3.5 sm:py-4 rounded-full font-semibold transition-all duration-300 shadow-lg shadow-red-600/30 hover:shadow-xl hover:shadow-red-600/40 flex items-center justify-center gap-3 w-full sm:w-auto touch-manipulation text-white" style="font-size: clamp(0.875rem, 1.5vw, 1rem);"> <span class="leading-tight">DM "STRATEGY" for Free Strategy Call</span>
-        <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform flex-shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-        </svg></button> <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="group border-2 border-white/20 hover:border-red-500/50 bg-white/5 hover:bg-white/10 backdrop-blur-sm px-7 sm:px-9 py-3.5 sm:py-4 rounded-full font-semibold transition-all duration-300 flex items-center justify-center gap-3 w-full sm:w-auto touch-manipulation text-white" style="font-size: clamp(0.875rem, 1.5vw, 1rem);">
-        <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-        </svg><span class="leading-tight">Contact via WhatsApp</span> </a>
+</head>
+<body class="bg-slate-950 text-slate-100">
+  <header class="mesh border-b border-white/10">
+    <nav class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
+      <div class="text-xl font-extrabold tracking-tight">VIKASH<span class="text-cyan-400">.</span></div>
+      <a href="#contact" class="px-4 py-2 bg-cyan-500 hover:bg-cyan-400 text-slate-900 rounded-lg font-semibold transition">Let's Talk</a>
+    </nav>
+
+    <section class="max-w-6xl mx-auto px-6 py-20 md:py-28 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <p class="text-cyan-300 font-semibold mb-4">Performance Marketing Portfolio</p>
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">Hi, I'm Vikash.<br>I help brands turn traffic into revenue.</h1>
+        <p class="text-slate-300 text-lg mb-8">Digital marketer focused on SEO, paid media, and landing page optimization. I build full-funnel campaigns that scale qualified leads while improving ROAS.</p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#projects" class="px-6 py-3 bg-cyan-500 hover:bg-cyan-400 text-slate-900 rounded-lg font-bold transition">View Case Studies</a>
+          <a href="#services" class="px-6 py-3 border border-slate-600 hover:border-cyan-400 rounded-lg font-semibold transition">Explore Services</a>
+        </div>
       </div>
-     </div>
-    </div>
-   </header><!-- Services Section -->
-   <main>
-    <section id="services" class="bg-[#0a0a0a] py-16 sm:py-20 md:py-24 relative px-4 sm:px-6">
-     <div class="absolute inset-0 bg-gradient-to-b from-red-900/5 to-transparent"></div>
-     <div class="max-w-7xl mx-auto relative z-10">
-      <div class="text-center mb-12 sm:mb-16"><span class="text-red-500 text-xs sm:text-sm font-semibold tracking-widest uppercase mb-3 sm:mb-4 block">What I Do</span>
-       <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-bold">Digital Marketing Services</h2>
+      <div class="grid grid-cols-2 gap-4">
+        <div class="bg-white/5 rounded-2xl p-6 border border-white/10">
+          <p class="text-3xl font-extrabold text-cyan-300">5+</p>
+          <p class="text-slate-300 mt-2">Years in Digital Marketing</p>
+        </div>
+        <div class="bg-white/5 rounded-2xl p-6 border border-white/10">
+          <p class="text-3xl font-extrabold text-emerald-300">120+</p>
+          <p class="text-slate-300 mt-2">Campaigns Managed</p>
+        </div>
+        <div class="bg-white/5 rounded-2xl p-6 border border-white/10">
+          <p class="text-3xl font-extrabold text-blue-300">3.9x</p>
+          <p class="text-slate-300 mt-2">Average ROAS</p>
+        </div>
+        <div class="bg-white/5 rounded-2xl p-6 border border-white/10">
+          <p class="text-3xl font-extrabold text-violet-300">42%</p>
+          <p class="text-slate-300 mt-2">Avg. CPL Reduction</p>
+        </div>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"><!-- SEO -->
-       <article class="card-hover bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-2xl p-8 group flex flex-col h-full">
-        <div class="w-14 h-14 bg-red-600/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-red-600/20 transition-colors flex-shrink-0">
-         <svg class="w-7 h-7 text-red-500" fill="none" stroke="currentColor" viewbox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-         </svg>
-        </div>
-        <h3 class="font-heading text-xl font-bold mb-3 flex-shrink-0">Search Engine Optimization (SEO)</h3>
-        <p class="text-gray-400 text-base leading-relaxed line-clamp-3">Improve search visibility and organic traffic with data-driven strategies that deliver sustainable growth.</p>
-       </article><!-- Google Ads -->
-       <article class="card-hover bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-2xl p-8 group flex flex-col h-full">
-        <div class="w-14 h-14 bg-red-600/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-red-600/20 transition-colors flex-shrink-0">
-         <svg class="w-7 h-7 text-red-500" fill="none" stroke="currentColor" viewbox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
-         </svg>
-        </div>
-        <h3 class="font-heading text-xl font-bold mb-3 flex-shrink-0">Google Ads Management</h3>
-        <p class="text-gray-400 text-base leading-relaxed line-clamp-3">Lower cost per lead and higher conversions through optimized campaigns and smart bidding strategies.</p>
-       </article><!-- Meta Ads -->
-       <article class="card-hover bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-2xl p-8 group flex flex-col h-full">
-        <div class="w-14 h-14 bg-red-600/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-red-600/20 transition-colors flex-shrink-0">
-         <svg class="w-7 h-7 text-red-500" fill="none" stroke="currentColor" viewbox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
-         </svg>
-        </div>
-        <h3 class="font-heading text-xl font-bold mb-3 flex-shrink-0">Facebook &amp; Instagram Ads</h3>
-        <p class="text-gray-400 text-base leading-relaxed line-clamp-3">Better reach, engagement, and ROAS with targeted campaigns across Facebook and Instagram.</p>
-       </article><!-- WordPress -->
-       <article class="card-hover bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-2xl p-8 group flex flex-col h-full">
-        <div class="w-14 h-14 bg-red-600/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-red-600/20 transition-colors flex-shrink-0">
-         <svg class="w-7 h-7 text-red-500" fill="none" stroke="currentColor" viewbox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-         </svg>
-        </div>
-        <h3 class="font-heading text-xl font-bold mb-3 flex-shrink-0">WordPress Website Development</h3>
-        <p class="text-gray-400 text-base leading-relaxed line-clamp-3">Fast, clean, conversion-focused sites built for performance and user experience.</p>
-       </article><!-- Creative Designing -->
-       <article class="card-hover bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-2xl p-8 group flex flex-col h-full">
-        <div class="w-14 h-14 bg-red-600/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-red-600/20 transition-colors flex-shrink-0">
-         <svg class="w-7 h-7 text-red-500" fill="none" stroke="currentColor" viewbox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
-         </svg>
-        </div>
-        <h3 class="font-heading text-xl font-bold mb-3 flex-shrink-0">Creative Design Services</h3>
-        <p class="text-gray-400 text-base leading-relaxed line-clamp-3">High-conversion ad creatives, social media designs, and brand visuals that improve engagement and campaign performance.</p>
-       </article><!-- Analytics -->
-       <article class="card-hover bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-2xl p-8 group flex flex-col h-full">
-        <div class="w-14 h-14 bg-red-600/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-red-600/20 transition-colors flex-shrink-0">
-         <svg class="w-7 h-7 text-red-500" fill="none" stroke="currentColor" viewbox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-         </svg>
-        </div>
-        <h3 class="font-heading text-xl font-bold mb-3 flex-shrink-0">Conversion Tracking &amp; Analytics Setup</h3>
-        <p class="text-gray-400 text-base leading-relaxed line-clamp-3">Clear data, real decisions. Complete tracking setup and reporting that helps you understand what's working and where to invest next.</p>
-       </article>
-      </div>
-     </div>
-    </section><!-- Process Section -->
-    <section id="process" class="relative py-16 sm:py-20 md:py-24 px-4 sm:px-6 overflow-hidden"><!-- Background gradient -->
-     <div class="absolute inset-0 bg-gradient-to-br from-[#0a0a0a] via-[#0f0000] to-[#1a0000]"></div>
-     <div class="max-w-7xl mx-auto relative z-10"><!-- Section Header -->
-      <div class="text-center mb-12 sm:mb-16"><span class="text-red-600 text-xs sm:text-sm font-semibold tracking-widest uppercase mb-3 sm:mb-4 block">MY PROCESS</span>
-       <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 sm:mb-6">How I Work</h2>
-       <p class="text-gray-400 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">A simple, clear, and data-driven approach that focuses on visibility, traffic, and performance.</p>
-      </div><!-- Process Cards Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"><!-- Card 1 -->
-       <article class="card-hover bg-[#0f0f0f] rounded-[18px] p-7 sm:p-8 border border-white/10 flex flex-col h-full">
-        <div class="w-12 h-12 bg-[#e11d2e] rounded-xl flex items-center justify-center mb-6 flex-shrink-0"><span class="text-white text-xl font-bold">1</span>
-        </div>
-        <h3 class="font-heading text-xl sm:text-2xl font-bold text-white mb-4 flex-shrink-0">Audit &amp; Analysis</h3>
-        <p class="text-gray-400 text-base leading-relaxed">I review your website, SEO, and ads to understand current performance, gaps, and opportunities.</p>
-       </article><!-- Card 2 -->
-       <article class="card-hover bg-[#0f0f0f] rounded-[18px] p-7 sm:p-8 border border-white/10 flex flex-col h-full">
-        <div class="w-12 h-12 bg-[#e11d2e] rounded-xl flex items-center justify-center mb-6 flex-shrink-0"><span class="text-white text-xl font-bold">2</span>
-        </div>
-        <h3 class="font-heading text-xl sm:text-2xl font-bold text-white mb-4 flex-shrink-0">Research &amp; Planning</h3>
-        <p class="text-gray-400 text-base leading-relaxed">I research keywords, competitors, and market trends to build a focused and realistic growth plan.</p>
-       </article><!-- Card 3 -->
-       <article class="card-hover bg-[#0f0f0f] rounded-[18px] p-7 sm:p-8 border border-white/10 flex flex-col h-full">
-        <div class="w-12 h-12 bg-[#e11d2e] rounded-xl flex items-center justify-center mb-6 flex-shrink-0"><span class="text-white text-xl font-bold">3</span>
-        </div>
-        <h3 class="font-heading text-xl sm:text-2xl font-bold text-white mb-4 flex-shrink-0">Strategy Setup</h3>
-        <p class="text-gray-400 text-base leading-relaxed">I create a clear strategy covering SEO, ads, and tracking so every action has a purpose.</p>
-       </article><!-- Card 4 -->
-       <article class="card-hover bg-[#0f0f0f] rounded-[18px] p-7 sm:p-8 border border-white/10 flex flex-col h-full">
-        <div class="w-12 h-12 bg-[#e11d2e] rounded-xl flex items-center justify-center mb-6 flex-shrink-0"><span class="text-white text-xl font-bold">4</span>
-        </div>
-        <h3 class="font-heading text-xl sm:text-2xl font-bold text-white mb-4 flex-shrink-0">Implementation</h3>
-        <p class="text-gray-400 text-base leading-relaxed">I apply technical fixes, optimize content, and launch campaigns with proper structure and tracking.</p>
-       </article><!-- Card 5 -->
-       <article class="card-hover bg-[#0f0f0f] rounded-[18px] p-7 sm:p-8 border border-white/10 flex flex-col h-full">
-        <div class="w-12 h-12 bg-[#e11d2e] rounded-xl flex items-center justify-center mb-6 flex-shrink-0"><span class="text-white text-xl font-bold">5</span>
-        </div>
-        <h3 class="font-heading text-xl sm:text-2xl font-bold text-white mb-4 flex-shrink-0">Optimization &amp; Growth</h3>
-        <p class="text-gray-400 text-base leading-relaxed">I continuously improve performance through testing, refinement, and smart budget allocation.</p>
-       </article><!-- Card 6 -->
-       <article class="card-hover bg-[#0f0f0f] rounded-[18px] p-7 sm:p-8 border border-white/10 flex flex-col h-full">
-        <div class="w-12 h-12 bg-[#e11d2e] rounded-xl flex items-center justify-center mb-6 flex-shrink-0"><span class="text-white text-xl font-bold">6</span>
-        </div>
-        <h3 class="font-heading text-xl sm:text-2xl font-bold text-white mb-4 flex-shrink-0">Tracking &amp; Reporting</h3>
-        <p class="text-gray-400 text-base leading-relaxed">I monitor results, analyze data, and share clear reports so progress is always visible and measurable.</p>
-       </article>
-      </div>
-     </div>
-    </section><!-- Results Section -->
-    <section id="results" class="bg-[#0f0f0f] py-16 sm:py-20 md:py-24 px-4 sm:px-6">
-     <div class="max-w-7xl mx-auto">
-      <div class="text-center mb-12 sm:mb-16"><span class="text-red-500 text-xs sm:text-sm font-semibold tracking-widest uppercase mb-3 sm:mb-4 block">Case Studies</span>
-       <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-bold">Real Results, Real Growth</h2>
-      </div>
-      <div class="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6"><!-- Local Gym -->
-       <div class="card-hover bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-2xl p-4 sm:p-6 lg:p-8 overflow-hidden relative">
-        <div class="absolute top-0 right-0 w-24 h-24 sm:w-32 sm:h-32 bg-red-600/10 rounded-full blur-3xl"></div>
-        <div class="relative z-10">
-         <div class="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4 lg:mb-6">
-          <div class="w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 bg-red-600/20 rounded-xl flex items-center justify-center flex-shrink-0"><span class="text-base sm:text-xl lg:text-2xl">🏋️</span>
-          </div>
-          <div>
-           <h3 class="font-heading font-bold text-sm sm:text-base lg:text-lg">Local Gym</h3>
-           <p class="text-gray-500 text-xs sm:text-sm">Google Ads</p>
-          </div>
-         </div>
-         <div class="space-y-3 sm:space-y-4">
-          <div class="bg-white/5 rounded-xl p-2 sm:p-3 lg:p-4">
-           <div class="flex items-center justify-between"><span class="text-gray-400 text-xs sm:text-sm">CTR</span> <span class="text-green-400 text-xs sm:text-sm font-medium">+165%</span>
-           </div>
-          </div>
-          <div class="bg-white/5 rounded-xl p-2 sm:p-3 lg:p-4">
-           <div class="flex items-center justify-between"><span class="text-gray-400 text-xs sm:text-sm">Cost per Lead</span> <span class="text-base sm:text-lg lg:text-xl font-bold text-white">-32%</span>
-           </div>
-          </div>
-         </div>
-        </div>
-       </div><!-- E-commerce Store -->
-       <div class="card-hover bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-2xl p-4 sm:p-6 lg:p-8 overflow-hidden relative">
-        <div class="absolute top-0 right-0 w-24 h-24 sm:w-32 sm:h-32 bg-red-600/10 rounded-full blur-3xl"></div>
-        <div class="relative z-10">
-         <div class="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4 lg:mb-6">
-          <div class="w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 bg-red-600/20 rounded-xl flex items-center justify-center flex-shrink-0"><span class="text-base sm:text-xl lg:text-2xl">🛒</span>
-          </div>
-          <div>
-           <h3 class="font-heading font-bold text-sm sm:text-base lg:text-lg">E-commerce</h3>
-           <p class="text-gray-500 text-xs sm:text-sm">SEO Campaign</p>
-          </div>
-         </div>
-         <div class="space-y-3 sm:space-y-4">
-          <div class="bg-white/5 rounded-xl p-2 sm:p-3 lg:p-4">
-           <div class="flex items-center justify-between"><span class="text-gray-400 text-xs sm:text-sm">Traffic</span> <span class="text-green-400 text-xs sm:text-sm font-medium">+68%</span>
-           </div>
-          </div>
-          <div class="bg-white/5 rounded-xl p-2 sm:p-3 lg:p-4">
-           <div class="flex items-center justify-between"><span class="text-gray-400 text-xs sm:text-sm">Page 1 Keywords</span> <span class="text-base sm:text-lg lg:text-xl font-bold text-white">36+</span>
-           </div>
-          </div>
-         </div>
-        </div>
-       </div><!-- Creator Brand -->
-       <div class="card-hover bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-2xl p-4 sm:p-6 lg:p-8 overflow-hidden relative">
-        <div class="absolute top-0 right-0 w-24 h-24 sm:w-32 sm:h-32 bg-red-600/10 rounded-full blur-3xl"></div>
-        <div class="relative z-10">
-         <div class="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4 lg:mb-6">
-          <div class="w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 bg-red-600/20 rounded-xl flex items-center justify-center flex-shrink-0"><span class="text-base sm:text-xl lg:text-2xl">✨</span>
-          </div>
-          <div>
-           <h3 class="font-heading font-bold text-sm sm:text-base lg:text-lg">Creator Brand</h3>
-           <p class="text-gray-500 text-xs sm:text-sm">Meta Ads</p>
-          </div>
-         </div>
-         <div class="space-y-3 sm:space-y-4">
-          <div class="bg-white/5 rounded-xl p-2 sm:p-3 lg:p-4">
-           <div class="flex items-center justify-between"><span class="text-gray-400 text-xs sm:text-sm">ROAS</span> <span class="text-green-400 text-xs sm:text-sm font-medium">1.8x → 3.0x</span>
-           </div>
-          </div>
-          <div class="bg-white/5 rounded-xl p-2 sm:p-3 lg:p-4">
-           <div class="flex items-center justify-between"><span class="text-gray-400 text-xs sm:text-sm">Engagement</span> <span class="text-base sm:text-lg lg:text-xl font-bold text-white">2x</span>
-           </div>
-          </div>
-         </div>
-        </div>
-       </div><!-- SaaS Startup -->
-       <div class="card-hover bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-2xl p-4 sm:p-6 lg:p-8 overflow-hidden relative">
-        <div class="absolute top-0 right-0 w-24 h-24 sm:w-32 sm:h-32 bg-red-600/10 rounded-full blur-3xl"></div>
-        <div class="relative z-10">
-         <div class="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4 lg:mb-6">
-          <div class="w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 bg-red-600/20 rounded-xl flex items-center justify-center flex-shrink-0"><span class="text-base sm:text-xl lg:text-2xl">💼</span>
-          </div>
-          <div>
-           <h3 class="font-heading font-bold text-sm sm:text-base lg:text-lg">SaaS Startup</h3>
-           <p class="text-gray-500 text-xs sm:text-sm">PPC Campaign</p>
-          </div>
-         </div>
-         <div class="space-y-3 sm:space-y-4">
-          <div class="bg-white/5 rounded-xl p-2 sm:p-3 lg:p-4">
-           <div class="flex items-center justify-between"><span class="text-gray-400 text-xs sm:text-sm">Conversions</span> <span class="text-green-400 text-xs sm:text-sm font-medium">+142%</span>
-           </div>
-          </div>
-          <div class="bg-white/5 rounded-xl p-2 sm:p-3 lg:p-4">
-           <div class="flex items-center justify-between"><span class="text-gray-400 text-xs sm:text-sm">CPA Reduction</span> <span class="text-base sm:text-lg lg:text-xl font-bold text-white">-45%</span>
-           </div>
-          </div>
-         </div>
-        </div>
-       </div><!-- Real Estate -->
-       <div class="card-hover bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-2xl p-4 sm:p-6 lg:p-8 overflow-hidden relative">
-        <div class="absolute top-0 right-0 w-24 h-24 sm:w-32 sm:h-32 bg-red-600/10 rounded-full blur-3xl"></div>
-        <div class="relative z-10">
-         <div class="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4 lg:mb-6">
-          <div class="w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 bg-red-600/20 rounded-xl flex items-center justify-center flex-shrink-0"><span class="text-base sm:text-xl lg:text-2xl">🏠</span>
-          </div>
-          <div>
-           <h3 class="font-heading font-bold text-sm sm:text-base lg:text-lg">Real Estate</h3>
-           <p class="text-gray-500 text-xs sm:text-sm">SEO + Ads</p>
-          </div>
-         </div>
-         <div class="space-y-3 sm:space-y-4">
-          <div class="bg-white/5 rounded-xl p-2 sm:p-3 lg:p-4">
-           <div class="flex items-center justify-between"><span class="text-gray-400 text-xs sm:text-sm">Inquiries</span> <span class="text-green-400 text-xs sm:text-sm font-medium">+230%</span>
-           </div>
-          </div>
-          <div class="bg-white/5 rounded-xl p-2 sm:p-3 lg:p-4">
-           <div class="flex items-center justify-between"><span class="text-gray-400 text-xs sm:text-sm">Quality Leads</span> <span class="text-base sm:text-lg lg:text-xl font-bold text-white">3.5x</span>
-           </div>
-          </div>
-         </div>
-        </div>
-       </div><!-- Healthcare -->
-       <div class="card-hover bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-2xl p-4 sm:p-6 lg:p-8 overflow-hidden relative">
-        <div class="absolute top-0 right-0 w-24 h-24 sm:w-32 sm:h-32 bg-red-600/10 rounded-full blur-3xl"></div>
-        <div class="relative z-10">
-         <div class="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4 lg:mb-6">
-          <div class="w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 bg-red-600/20 rounded-xl flex items-center justify-center flex-shrink-0"><span class="text-base sm:text-xl lg:text-2xl">🏥</span>
-          </div>
-          <div>
-           <h3 class="font-heading font-bold text-sm sm:text-base lg:text-lg">Healthcare</h3>
-           <p class="text-gray-500 text-xs sm:text-sm">Local SEO</p>
-          </div>
-         </div>
-         <div class="space-y-3 sm:space-y-4">
-          <div class="bg-white/5 rounded-xl p-2 sm:p-3 lg:p-4">
-           <div class="flex items-center justify-between"><span class="text-gray-400 text-xs sm:text-sm">Local Rankings</span> <span class="text-green-400 text-xs sm:text-sm font-medium">Top 3</span>
-           </div>
-          </div>
-          <div class="bg-white/5 rounded-xl p-2 sm:p-3 lg:p-4">
-           <div class="flex items-center justify-between"><span class="text-gray-400 text-xs sm:text-sm">Appointments</span> <span class="text-base sm:text-lg lg:text-xl font-bold text-white">+180%</span>
-           </div>
-          </div>
-         </div>
-        </div>
-       </div>
-      </div><!-- Trust Line -->
-      <div class="mt-12 sm:mt-16 text-center px-4">
-       <div class="inline-flex items-center gap-3 sm:gap-4 bg-white/5 border border-white/10 rounded-full px-4 sm:px-8 py-3 sm:py-4 max-w-full">
-        <div class="flex -space-x-2">
-         <div class="w-7 h-7 sm:w-8 sm:h-8 bg-red-600 rounded-full border-2 border-[#0f0f0f] flex items-center justify-center text-xs font-bold">
-          V
-         </div>
-         <div class="w-7 h-7 sm:w-8 sm:h-8 bg-gray-700 rounded-full border-2 border-[#0f0f0f] flex items-center justify-center text-xs">
-          🏢
-         </div>
-         <div class="w-7 h-7 sm:w-8 sm:h-8 bg-gray-600 rounded-full border-2 border-[#0f0f0f] flex items-center justify-center text-xs">
-          📈
-         </div>
-         <div class="w-7 h-7 sm:w-8 sm:h-8 bg-gray-800 rounded-full border-2 border-[#0f0f0f] flex items-center justify-center text-xs font-bold">
-          +
-         </div>
-        </div><span class="text-gray-300 text-sm sm:text-base">Trusted by <span class="text-white font-semibold">120+</span> businesses and creators</span>
-       </div>
-      </div>
-     </div>
-    </section><!-- About Section -->
-    <section id="about" class="bg-[#0a0a0a] py-16 sm:py-20 md:py-24 relative px-4 sm:px-6">
-     <div class="absolute inset-0 bg-gradient-to-t from-red-900/5 to-transparent"></div>
-     <div class="max-w-7xl mx-auto relative z-10">
-      <div class="grid lg:grid-cols-2 gap-8 sm:gap-12 lg:gap-16 items-center">
-       <div><span class="text-red-500 text-xs sm:text-sm font-semibold tracking-widest uppercase mb-3 sm:mb-4 block">About</span>
-        <h2 id="about-title" class="font-heading text-3xl sm:text-4xl md:text-5xl font-bold mb-6 sm:mb-8">About Me</h2>
-        <p id="about-text" class="text-base sm:text-lg text-gray-400 leading-relaxed mb-6 sm:mb-8">Hi, I'm Vikash Kumar, a digital marketer based in Delhi. I help businesses improve visibility, attract quality traffic, and run profitable ad campaigns. My work is focused on clear planning, consistent execution, and results that can be measured and understood in real business terms.</p>
-        <div class="flex flex-wrap gap-3 sm:gap-4">
-         <div class="bg-white/5 border border-white/10 rounded-xl px-4 sm:px-6 py-3 sm:py-4"><span class="text-2xl sm:text-3xl font-bold text-white block">5+</span> <span class="text-gray-500 text-xs sm:text-sm">Years Experience</span>
-         </div>
-         <div class="bg-white/5 border border-white/10 rounded-xl px-4 sm:px-6 py-3 sm:py-4"><span class="text-2xl sm:text-3xl font-bold text-white block">120+</span> <span class="text-gray-500 text-xs sm:text-sm">Projects Completed</span>
-         </div>
-         <div class="bg-white/5 border border-white/10 rounded-xl px-4 sm:px-6 py-3 sm:py-4"><span class="text-2xl sm:text-3xl font-bold text-white block">₹2Cr+</span> <span class="text-gray-500 text-xs sm:text-sm">Ad Spend Managed</span>
-         </div>
-        </div>
-       </div>
-       <div class="relative order-first lg:order-last">
-        <div class="aspect-square bg-gradient-to-br from-red-600/20 to-red-900/10 rounded-3xl border border-red-600/20 flex items-center justify-center relative overflow-hidden">
-         <div class="absolute inset-0 bg-gradient-to-br from-red-600/10 to-transparent"></div>
-         <div class="text-center relative z-10">
-          <div class="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 bg-gradient-to-br from-red-600 to-red-800 rounded-full mx-auto mb-4 sm:mb-6 flex items-center justify-center text-4xl sm:text-5xl font-heading font-bold shadow-2xl">
-           VK
-          </div>
-          <h3 class="font-heading text-xl sm:text-2xl font-bold">Vikash Kumar</h3>
-          <p class="text-red-400 text-sm sm:text-base">Digital Marketing Expert</p>
-         </div>
-         <div class="absolute -bottom-10 -right-10 w-32 h-32 sm:w-40 sm:h-40 bg-red-600/20 rounded-full blur-3xl"></div>
-         <div class="absolute -top-10 -left-10 w-24 h-24 sm:w-32 sm:h-32 bg-red-600/10 rounded-full blur-3xl"></div>
-        </div>
-       </div>
-      </div>
-     </div>
-    </section><!-- Contact Section -->
-    <section id="contact" class="relative py-24 px-4 sm:px-6 overflow-hidden"><!-- Background gradient -->
-     <div class="absolute inset-0 bg-gradient-to-br from-[#000000] via-[#0a0000] to-[#140202]"></div>
-     <div class="max-w-7xl mx-auto relative z-10"><!-- Section Header - Centered -->
-      <div class="text-center mb-16">
-       <p id="contact-subtitle" class="text-sm font-semibold tracking-widest uppercase text-red-500 mb-3">GET IN TOUCH</p>
-       <h2 id="contact-heading" class="font-heading text-4xl sm:text-5xl font-bold text-white mb-4">Let's Drive Your <span class="text-red-600">Organic Growth</span></h2>
-       <p id="contact-description" class="text-gray-400 text-lg max-w-2xl mx-auto">Ready to transform your SEO performance? Fill out the form below and let's discuss your project.</p>
-      </div><!-- Two Column Layout -->
-      <div class="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto"><!-- Left Column: Contact Information + What to Expect -->
-       <div class="space-y-6"><!-- Contact Information Card -->
-        <div class="bg-gradient-to-br from-[#0f0f0f] to-[#1a1a1a] rounded-2xl p-7 sm:p-8 shadow-xl border border-white/5">
-         <h3 class="font-heading text-2xl font-bold text-white mb-8">Contact Information</h3><!-- Contact Details -->
-         <div class="space-y-6"><!-- Email -->
-          <div class="flex items-start gap-4">
-           <div class="w-12 h-12 bg-red-600/10 rounded-xl flex items-center justify-center flex-shrink-0">
-            <svg class="w-6 h-6 text-red-500" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-            </svg>
-           </div>
-           <div>
-            <p class="text-gray-400 text-sm mb-1">Email</p>
-            <p id="contact-email" class="text-white font-medium text-base break-all">amitkumar.seo@outlook.com</p>
-           </div>
-          </div><!-- WhatsApp -->
-          <div class="flex items-start gap-4">
-           <div class="w-12 h-12 bg-red-600/10 rounded-xl flex items-center justify-center flex-shrink-0">
-            <svg class="w-6 h-6 text-red-500" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-            </svg>
-           </div>
-           <div>
-            <p class="text-gray-400 text-sm mb-1">WhatsApp</p>
-            <p id="contact-whatsapp" class="text-white font-medium text-base">+91 93100 68733</p>
-           </div>
-          </div><!-- LinkedIn -->
-          <div class="flex items-start gap-4">
-           <div class="w-12 h-12 bg-red-600/10 rounded-xl flex items-center justify-center flex-shrink-0">
-            <svg class="w-6 h-6 text-red-500" fill="currentColor" viewbox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-            </svg>
-           </div>
-           <div>
-            <p class="text-gray-400 text-sm mb-1">LinkedIn</p>
-            <p id="contact-linkedin" class="text-white font-medium text-base break-all">linkedin.com/in/digital-amit-kumar-sharma</p>
-           </div>
-          </div>
-         </div>
-        </div><!-- What to Expect Card -->
-        <div class="bg-[#1a1a1a] rounded-2xl p-6 sm:p-7 shadow-xl border border-white/5">
-         <h3 class="font-heading text-xl font-bold text-white mb-6">What to Expect</h3><!-- Bullet Points -->
-         <div class="space-y-4"><!-- Point 1 -->
-          <div class="flex items-start gap-3">
-           <div class="w-6 h-6 flex items-center justify-center flex-shrink-0 mt-0.5">
-            <svg class="w-5 h-5 text-red-500" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-            </svg>
-           </div>
-           <p class="text-white text-sm leading-relaxed">Free strategy discussion call</p>
-          </div><!-- Point 2 -->
-          <div class="flex items-start gap-3">
-           <div class="w-6 h-6 flex items-center justify-center flex-shrink-0 mt-0.5">
-            <svg class="w-5 h-5 text-red-500" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-            </svg>
-           </div>
-           <p class="text-white text-sm leading-relaxed">Quick website &amp; ads performance review</p>
-          </div><!-- Point 3 -->
-          <div class="flex items-start gap-3">
-           <div class="w-6 h-6 flex items-center justify-center flex-shrink-0 mt-0.5">
-            <svg class="w-5 h-5 text-red-500" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-            </svg>
-           </div>
-           <p class="text-white text-sm leading-relaxed">Clear growth roadmap (SEO + Ads)</p>
-          </div><!-- Point 4 -->
-          <div class="flex items-start gap-3">
-           <div class="w-6 h-6 flex items-center justify-center flex-shrink-0 mt-0.5">
-            <svg class="w-5 h-5 text-red-500" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-            </svg>
-           </div>
-           <p class="text-white text-sm leading-relaxed">Response within 24 hours</p>
-          </div>
-         </div>
-        </div>
-       </div><!-- Right Column: Contact Form Card -->
-       <div class="bg-[#0f0f0f] rounded-2xl p-7 sm:p-8 shadow-xl border border-white/5" style="box-shadow: 0 20px 60px rgba(225, 29, 46, 0.15), 0 0 30px rgba(225, 29, 46, 0.1);">
-        <form id="contact-form-element" class="space-y-5"><!-- Full Name -->
-         <div><label for="full-name" class="block text-sm font-medium text-[#d1d5db] mb-2"> Full Name <span class="text-[#e11d2e]">*</span> </label> <input type="text" id="full-name" name="full-name" required class="w-full h-[45px] bg-[#0b0b0b] border border-[#1f1f1f] rounded-lg px-4 text-white placeholder-[#9ca3af] focus:outline-none focus:border-[#e11d2e] focus:ring-2 focus:ring-[#e11d2e]/20 transition-all" placeholder="Your full name">
-         </div><!-- Mobile Number -->
-         <div><label for="mobile-number" class="block text-sm font-medium text-[#d1d5db] mb-2"> Mobile Number <span class="text-[#e11d2e]">*</span> </label> <input type="tel" id="mobile-number" name="mobile-number" required class="w-full h-[45px] bg-[#0b0b0b] border border-[#1f1f1f] rounded-lg px-4 text-white placeholder-[#9ca3af] focus:outline-none focus:border-[#e11d2e] focus:ring-2 focus:ring-[#e11d2e]/20 transition-all" placeholder="+91 XXXXX XXXXX">
-         </div><!-- Email Address (Optional) -->
-         <div><label for="email" class="block text-sm font-medium text-[#d1d5db] mb-2"> Email Address </label> <input type="email" id="email" name="email" class="w-full h-[45px] bg-[#0b0b0b] border border-[#1f1f1f] rounded-lg px-4 text-white placeholder-[#9ca3af] focus:outline-none focus:border-[#e11d2e] focus:ring-2 focus:ring-[#e11d2e]/20 transition-all" placeholder="your@email.com">
-         </div><!-- Industry Dropdown -->
-         <div><label for="industry" class="block text-sm font-medium text-[#d1d5db] mb-2"> Industry </label> <select id="industry" name="industry" class="w-full h-[45px] bg-[#0b0b0b] border border-[#1f1f1f] rounded-lg px-4 text-white focus:outline-none focus:border-[#e11d2e] focus:ring-2 focus:ring-[#e11d2e]/20 transition-all appearance-none" style="background-image: url('data:image/svg+xml;charset=UTF-8,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%23e11d2e%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3e%3cpolyline points=%276 9 12 15 18 9%27%3e%3c/polyline%3e%3c/svg%3e'); background-repeat: no-repeat; background-position: right 12px center; background-size: 20px; padding-right: 40px;"> <option value="" disabled selected style="color: #9ca3af;">Select your industry</option> <option value="E-commerce">E-commerce</option> <option value="Local Business">Local Business</option> <option value="Startup">Startup</option> <option value="Agency">Agency</option> <option value="Service Business">Service Business</option> <option value="Other">Other</option> </select>
-         </div><!-- Message / Query -->
-         <div><label for="message" class="block text-sm font-medium text-[#d1d5db] mb-2"> Message / Query </label> <textarea id="message" name="message" rows="4" class="w-full bg-[#0b0b0b] border border-[#1f1f1f] rounded-lg px-4 py-3 text-white placeholder-[#9ca3af] focus:outline-none focus:border-[#e11d2e] focus:ring-2 focus:ring-[#e11d2e]/20 transition-all resize-vertical" placeholder="Tell me about your business goals and what you want to improve..."></textarea>
-         </div><!-- Submit Button --> <button type="submit" id="submit-btn" class="w-full h-[52px] bg-[#e11d2e] hover:bg-[#b91c1c] active:bg-[#991b1b] px-8 rounded-lg font-semibold text-base text-white transition-all duration-300 flex items-center justify-center gap-3 touch-manipulation disabled:opacity-50 disabled:cursor-not-allowed" style="box-shadow: 0 8px 24px rgba(225, 29, 46, 0.3), 0 0 20px rgba(225, 29, 46, 0.15);"> <span id="submit-text">Send Message</span>
-          <div id="submit-spinner" class="spinner hidden"></div></button>
-        </form><!-- Success Message (Hidden by default) -->
-        <div id="success-message" class="hidden mt-6 bg-[#e11d2e]/10 border border-[#e11d2e]/30 rounded-lg p-6">
-         <div class="flex items-start gap-3">
-          <svg class="w-6 h-6 text-[#e11d2e] flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-          </svg>
-          <div>
-           <h4 class="font-semibold text-lg text-white mb-1">Thank you for reaching out!</h4>
-           <p class="text-sm text-gray-400">Your message has been received and I will contact you shortly.</p>
-          </div>
-         </div>
-        </div>
-       </div>
-      </div>
-     </div>
     </section>
-   </main><!-- Footer -->
-   <footer class="bg-[#0a0a0a] border-t border-white/5 py-6 sm:py-8 px-4 sm:px-6">
-    <div class="max-w-7xl mx-auto">
-     <div class="flex flex-col md:flex-row justify-between items-center gap-4">
-      <div class="font-heading font-bold text-lg sm:text-xl"><span class="text-white">VIKASH</span><span class="text-red-600">.</span>
+  </header>
+
+  <main>
+    <section id="services" class="max-w-6xl mx-auto px-6 py-20">
+      <h2 class="text-3xl md:text-4xl font-extrabold mb-3">What I Do</h2>
+      <p class="text-slate-300 mb-10">End-to-end marketing execution designed for measurable growth.</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+          <h3 class="font-bold text-xl mb-3">SEO Strategy</h3>
+          <p class="text-slate-300">Technical audits, content planning, and on-page optimization to increase long-term organic visibility.</p>
+        </article>
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+          <h3 class="font-bold text-xl mb-3">Google Ads</h3>
+          <p class="text-slate-300">Search, display, and remarketing campaigns optimized for intent-driven leads and efficient spend.</p>
+        </article>
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+          <h3 class="font-bold text-xl mb-3">Meta Ads</h3>
+          <p class="text-slate-300">Creative-led Facebook and Instagram campaigns with audience testing and conversion-focused funnels.</p>
+        </article>
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+          <h3 class="font-bold text-xl mb-3">Landing Page CRO</h3>
+          <p class="text-slate-300">Wireframes, messaging, and A/B testing that convert paid clicks into qualified inquiries.</p>
+        </article>
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+          <h3 class="font-bold text-xl mb-3">Marketing Analytics</h3>
+          <p class="text-slate-300">GA4, GTM, and event tracking setup for transparent reporting and smarter campaign decisions.</p>
+        </article>
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+          <h3 class="font-bold text-xl mb-3">Content & Creative</h3>
+          <p class="text-slate-300">Ad copy, hooks, and visual direction tailored for performance across channels.</p>
+        </article>
       </div>
-      <p class="text-gray-500 text-xs sm:text-sm text-center">© 2026 Vikash Kumar. All rights reserved.</p>
-      <div class="flex items-center gap-3 sm:gap-4"><!-- Facebook --> <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-red-500 transition-colors touch-manipulation" aria-label="Facebook">
-        <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
-        </svg></a> <!-- Instagram --> <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-red-500 transition-colors touch-manipulation" aria-label="Instagram">
-        <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-        </svg></a> <!-- LinkedIn --> <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-red-500 transition-colors touch-manipulation" aria-label="LinkedIn">
-        <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 .16.774.157 1.729v20.542C.157 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-        </svg></a> <!-- Twitter/X --> <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-red-500 transition-colors touch-manipulation" aria-label="Twitter">
-        <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-        </svg></a> <!-- Medium --> <a href="https://medium.com" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-red-500 transition-colors touch-manipulation" aria-label="Medium">
-        <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z" />
-        </svg></a>
-      </div>
-     </div>
-    </div>
-   </footer>
-  </div>
-  <script>
-    const defaultConfig = {
-      headline: 'Vikash Kumar',
-      sub_headline: 'Digital Marketing & Performance Strategist',
-      hero_description: 'Helping businesses grow through SEO, Google Ads, and Meta Ads with real, measurable results.',
-      cta_text: 'DM "STRATEGY" for Free Strategy Call',
-      about_title: 'About Me',
-      about_text: "Hi, I'm Vikash Kumar, a digital marketer based in Delhi. I help businesses improve visibility, attract quality traffic, and run profitable ad campaigns. My work is focused on clear planning, consistent execution, and results that can be measured and understood in real business terms.",
-      contact_subtitle: 'GET IN TOUCH',
-      contact_heading: "Let's Drive Your Organic Growth",
-      contact_description: "Ready to transform your SEO performance? Fill out the form below and let's discuss your project.",
-      contact_email: 'amitkumar.seo@outlook.com',
-      contact_whatsapp: '+91 93100 68733',
-      contact_linkedin: 'linkedin.com/in/digital-amit-kumar-sharma',
-      background_color: '#0a0a0a',
-      accent_color: '#dc2626',
-      text_color: '#ffffff',
-      secondary_text_color: '#9ca3af',
-      surface_color: '#0f0f0f',
-      font_family: 'Space Grotesk',
-      font_size: 16
-    };
+    </section>
 
-    let allSubmissions = [];
-
-    const dataHandler = {
-      onDataChanged(data) {
-        allSubmissions = data;
-      }
-    };
-
-    async function onConfigChange(config) {
-      // Update headline
-      const headlineEl = document.getElementById('headline');
-      if (headlineEl) {
-        headlineEl.textContent = config.headline || defaultConfig.headline;
-      }
-
-      // Update sub-headline
-      const subHeadlineEl = document.getElementById('sub-headline');
-      if (subHeadlineEl) {
-        subHeadlineEl.textContent = config.sub_headline || defaultConfig.sub_headline;
-      }
-
-      // Update hero description
-      const heroDescEl = document.getElementById('hero-description');
-      if (heroDescEl) {
-        heroDescEl.textContent = config.hero_description || defaultConfig.hero_description;
-      }
-
-      // Update CTA button
-      const ctaButton = document.getElementById('cta-button');
-      if (ctaButton) {
-        const ctaText = config.cta_text || defaultConfig.cta_text;
-        ctaButton.innerHTML = `<span class="leading-tight">${ctaText}</span><svg class="w-5 h-5 group-hover:translate-x-1 transition-transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>`;
-      }
-
-      // Update about section
-      const aboutTitleEl = document.getElementById('about-title');
-      if (aboutTitleEl) {
-        aboutTitleEl.textContent = config.about_title || defaultConfig.about_title;
-      }
-
-      const aboutTextEl = document.getElementById('about-text');
-      if (aboutTextEl) {
-        aboutTextEl.textContent = config.about_text || defaultConfig.about_text;
-      }
-
-      // Update contact section
-      const contactSubtitleEl = document.getElementById('contact-subtitle');
-      if (contactSubtitleEl) {
-        contactSubtitleEl.textContent = config.contact_subtitle || defaultConfig.contact_subtitle;
-      }
-
-      const contactHeadingEl = document.getElementById('contact-heading');
-      if (contactHeadingEl) {
-        const heading = config.contact_heading || defaultConfig.contact_heading;
-        const accentColor = config.accent_color || defaultConfig.accent_color;
-        
-        if (heading.includes('Organic Growth')) {
-          const parts = heading.split('Organic Growth');
-          contactHeadingEl.innerHTML = `${parts[0]}<span style="color: ${accentColor};">Organic Growth</span>${parts[1] || ''}`;
-        } else {
-          contactHeadingEl.textContent = heading;
-        }
-      }
-
-      const contactDescEl = document.getElementById('contact-description');
-      if (contactDescEl) {
-        contactDescEl.textContent = config.contact_description || defaultConfig.contact_description;
-      }
-
-      const contactEmailEl = document.getElementById('contact-email');
-      if (contactEmailEl) {
-        contactEmailEl.textContent = config.contact_email || defaultConfig.contact_email;
-      }
-
-      const contactWhatsappEl = document.getElementById('contact-whatsapp');
-      if (contactWhatsappEl) {
-        contactWhatsappEl.textContent = config.contact_whatsapp || defaultConfig.contact_whatsapp;
-      }
-
-      const contactLinkedinEl = document.getElementById('contact-linkedin');
-      if (contactLinkedinEl) {
-        contactLinkedinEl.textContent = config.contact_linkedin || defaultConfig.contact_linkedin;
-      }
-
-      // Apply colors
-      const bgColor = config.background_color || defaultConfig.background_color;
-      const accentColor = config.accent_color || defaultConfig.accent_color;
-      const textColor = config.text_color || defaultConfig.text_color;
-
-      document.body.style.backgroundColor = bgColor;
-      document.body.style.color = textColor;
-
-      // Apply font
-      const fontFamily = config.font_family || defaultConfig.font_family;
-      const baseFontStack = 'Inter, sans-serif';
-      document.querySelectorAll('.font-heading').forEach(el => {
-        el.style.fontFamily = `${fontFamily}, ${baseFontStack}`;
-      });
-
-      // Apply font size scaling
-      const fontSize = config.font_size || defaultConfig.font_size;
-      document.body.style.fontSize = `${fontSize}px`;
-    }
-
-    function mapToCapabilities(config) {
-      return {
-        recolorables: [
-          {
-            get: () => config.background_color || defaultConfig.background_color,
-            set: (value) => {
-              config.background_color = value;
-              if (window.elementSdk) window.elementSdk.setConfig({ background_color: value });
-            }
-          },
-          {
-            get: () => config.surface_color || defaultConfig.surface_color,
-            set: (value) => {
-              config.surface_color = value;
-              if (window.elementSdk) window.elementSdk.setConfig({ surface_color: value });
-            }
-          },
-          {
-            get: () => config.text_color || defaultConfig.text_color,
-            set: (value) => {
-              config.text_color = value;
-              if (window.elementSdk) window.elementSdk.setConfig({ text_color: value });
-            }
-          },
-          {
-            get: () => config.accent_color || defaultConfig.accent_color,
-            set: (value) => {
-              config.accent_color = value;
-              if (window.elementSdk) window.elementSdk.setConfig({ accent_color: value });
-            }
-          },
-          {
-            get: () => config.secondary_text_color || defaultConfig.secondary_text_color,
-            set: (value) => {
-              config.secondary_text_color = value;
-              if (window.elementSdk) window.elementSdk.setConfig({ secondary_text_color: value });
-            }
-          }
-        ],
-        borderables: [],
-        fontEditable: {
-          get: () => config.font_family || defaultConfig.font_family,
-          set: (value) => {
-            config.font_family = value;
-            if (window.elementSdk) window.elementSdk.setConfig({ font_family: value });
-          }
-        },
-        fontSizeable: {
-          get: () => config.font_size || defaultConfig.font_size,
-          set: (value) => {
-            config.font_size = value;
-            if (window.elementSdk) window.elementSdk.setConfig({ font_size: value });
-          }
-        }
-      };
-    }
-
-    function mapToEditPanelValues(config) {
-      return new Map([
-        ['headline', config.headline || defaultConfig.headline],
-        ['sub_headline', config.sub_headline || defaultConfig.sub_headline],
-        ['hero_description', config.hero_description || defaultConfig.hero_description],
-        ['cta_text', config.cta_text || defaultConfig.cta_text],
-        ['about_title', config.about_title || defaultConfig.about_title],
-        ['about_text', config.about_text || defaultConfig.about_text],
-        ['contact_subtitle', config.contact_subtitle || defaultConfig.contact_subtitle],
-        ['contact_heading', config.contact_heading || defaultConfig.contact_heading],
-        ['contact_description', config.contact_description || defaultConfig.contact_description],
-        ['contact_email', config.contact_email || defaultConfig.contact_email],
-        ['contact_whatsapp', config.contact_whatsapp || defaultConfig.contact_whatsapp],
-        ['contact_linkedin', config.contact_linkedin || defaultConfig.contact_linkedin]
-      ]);
-    }
-
-    function showToast(message, duration = 4000) {
-      const toast = document.createElement('div');
-      toast.className = 'toast';
-      toast.innerHTML = `
-        <div class="flex items-center gap-3">
-          <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-          </svg>
-          <p class="font-medium">${message}</p>
+    <section id="projects" class="bg-slate-900/50 border-y border-slate-800">
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <h2 class="text-3xl md:text-4xl font-extrabold mb-3">Featured Case Studies</h2>
+        <p class="text-slate-300 mb-10">A snapshot of campaign outcomes across industries.</p>
+        <div class="space-y-6">
+          <article class="bg-slate-950 border border-slate-800 rounded-2xl p-6 md:p-8">
+            <p class="text-cyan-300 font-semibold mb-2">E-commerce Fashion Brand</p>
+            <h3 class="text-2xl font-bold mb-3">Scaled monthly revenue by 2.7x in 5 months</h3>
+            <p class="text-slate-300">Restructured Google Shopping campaigns, improved feed quality, and launched remarketing flows. Result: ROAS increased from 1.8x to 4.6x while reducing CAC by 31%.</p>
+          </article>
+          <article class="bg-slate-950 border border-slate-800 rounded-2xl p-6 md:p-8">
+            <p class="text-emerald-300 font-semibold mb-2">B2B SaaS Company</p>
+            <h3 class="text-2xl font-bold mb-3">Cut cost per demo by 44%</h3>
+            <p class="text-slate-300">Built intent-based search campaign clusters and redesigned demo landing pages with clearer CTAs. Lead quality improved and SQL rate rose by 26%.</p>
+          </article>
+          <article class="bg-slate-950 border border-slate-800 rounded-2xl p-6 md:p-8">
+            <p class="text-violet-300 font-semibold mb-2">Local Services Business</p>
+            <h3 class="text-2xl font-bold mb-3">Generated 3x more qualified leads from organic + paid</h3>
+            <p class="text-slate-300">Implemented local SEO pages, call tracking, and Meta lead campaigns. Booked consultations grew from 38/month to 117/month in one quarter.</p>
+          </article>
         </div>
-      `;
-      document.body.appendChild(toast);
+      </div>
+    </section>
 
-      setTimeout(() => {
-        toast.style.animation = 'slideInRight 0.4s ease-out reverse';
-        setTimeout(() => toast.remove(), 400);
-      }, duration);
-    }
+    <section id="about" class="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-3 gap-8 items-start">
+      <div class="md:col-span-2">
+        <h2 class="text-3xl md:text-4xl font-extrabold mb-4">About Vikash</h2>
+        <p class="text-slate-300 mb-4">I'm a marketing specialist with a strong focus on performance metrics, customer psychology, and scalable acquisition systems. I work with founders and teams who need both strategic direction and hands-on execution.</p>
+        <p class="text-slate-300">From campaign setup to reporting, I keep things transparent, fast, and results-driven so businesses can confidently invest in channels that perform.</p>
+      </div>
+      <aside class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <h3 class="font-bold text-xl mb-4">Tools I Use</h3>
+        <ul class="space-y-2 text-slate-300">
+          <li>Google Ads & Keyword Planner</li>
+          <li>Meta Ads Manager</li>
+          <li>GA4 + Google Tag Manager</li>
+          <li>Ahrefs / SEMrush</li>
+          <li>Looker Studio Dashboards</li>
+        </ul>
+      </aside>
+    </section>
 
-    // Smooth scroll for navigation
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function(e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          const mobileMenu = document.getElementById('mobile-menu');
-          const menuIcon = document.getElementById('menu-icon');
-          const closeIcon = document.getElementById('close-icon');
-          if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
-            mobileMenu.classList.add('hidden');
-            menuIcon.classList.remove('hidden');
-            closeIcon.classList.add('hidden');
-          }
-        }
-      });
-    });
-
-    // Mobile menu toggle
-    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const menuIcon = document.getElementById('menu-icon');
-    const closeIcon = document.getElementById('close-icon');
-
-    if (mobileMenuBtn && mobileMenu) {
-      mobileMenuBtn.addEventListener('click', function(e) {
-        e.preventDefault();
-        const isExpanded = mobileMenu.classList.contains('hidden');
-        mobileMenu.classList.toggle('hidden');
-        menuIcon.classList.toggle('hidden');
-        closeIcon.classList.toggle('hidden');
-        mobileMenuBtn.setAttribute('aria-expanded', isExpanded);
-      });
-    }
-
-    // Form submission handler
-    const contactForm = document.getElementById('contact-form-element');
-    const submitBtn = document.getElementById('submit-btn');
-    const submitText = document.getElementById('submit-text');
-    const submitSpinner = document.getElementById('submit-spinner');
-    const successMessage = document.getElementById('success-message');
-
-    if (contactForm) {
-      contactForm.addEventListener('submit', async function(e) {
-        e.preventDefault();
-
-        // Check if max limit reached
-        if (allSubmissions.length >= 999) {
-          showToast('Maximum limit of 999 submissions reached. Please contact via email or WhatsApp.');
-          return;
-        }
-
-        // Disable button and show loading state
-        submitBtn.disabled = true;
-        submitText.textContent = 'Sending...';
-        submitSpinner.classList.remove('hidden');
-
-        // Get form data
-        const formData = {
-          timestamp: new Date().toISOString(),
-          full_name: document.getElementById('full-name').value,
-          mobile_number: document.getElementById('mobile-number').value,
-          email: document.getElementById('email').value || '',
-          industry: document.getElementById('industry').value || '',
-          message: document.getElementById('message').value || ''
-        };
-
-        // Submit to Data SDK
-        if (window.dataSdk) {
-          const result = await window.dataSdk.create(formData);
-
-          if (result.isOk) {
-            // Show success message
-            contactForm.classList.add('hidden');
-            successMessage.classList.remove('hidden');
-            showToast('Form submitted successfully! I\'ll get back to you soon.');
-
-            // Reset form after 5 seconds and show it again
-            setTimeout(() => {
-              contactForm.reset();
-              contactForm.classList.remove('hidden');
-              successMessage.classList.add('hidden');
-            }, 5000);
-          } else {
-            showToast('Error submitting form. Please try again or contact via email or WhatsApp.');
-            console.error('Form submission error:', result.error);
-          }
-        }
-
-        // Reset button state
-        submitBtn.disabled = false;
-        submitText.textContent = 'Send Message';
-        submitSpinner.classList.add('hidden');
-      });
-    }
-
-    // Initialize SDKs
-    async function initializeApp() {
-      if (window.dataSdk) {
-        const initResult = await window.dataSdk.init(dataHandler);
-        if (!initResult.isOk) {
-          console.error('Failed to initialize Data SDK:', initResult.error);
-        }
-      }
-
-      if (window.elementSdk) {
-        window.elementSdk.init({
-          defaultConfig,
-          onConfigChange,
-          mapToCapabilities,
-          mapToEditPanelValues
-        });
-      }
-    }
-
-    initializeApp();
-  </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c71918f67c4b117',t:'MTc2OTk1MDE2NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+    <section id="contact" class="max-w-6xl mx-auto px-6 pb-20">
+      <div class="bg-gradient-to-r from-cyan-500 to-emerald-500 rounded-3xl p-8 md:p-12 text-slate-900">
+        <h2 class="text-3xl md:text-4xl font-extrabold mb-3">Need a marketer who delivers outcomes?</h2>
+        <p class="text-lg mb-6">Let's discuss your goals and build a growth plan for your brand.</p>
+        <div class="flex flex-wrap gap-4">
+          <a href="mailto:vikash.marketing@example.com" class="px-6 py-3 bg-slate-900 text-white rounded-lg font-bold">vikash.marketing@example.com</a>
+          <a href="tel:+919876543210" class="px-6 py-3 bg-white rounded-lg font-bold">+91 98765 43210</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
 </html>
